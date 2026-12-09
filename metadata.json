@@ -1,0 +1,6 @@
+{
+  "name": "Cambodia Economic & Trade Analytics (Project 01)",
+  "description": "Executive analytics and data validation suite for official Cambodia DataEF and GDCE provincial enterprise, market, and international trade statistics (2021–2025).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
